@@ -1,0 +1,38 @@
+ /* Optional reset */
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+
+ body {
+    background-color: midnightblue;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+ }
+ .name-box {
+    background-color: white;
+    border: 2px solid #ddd;
+    border: 20px;
+    /* Smmoth rounded corners */
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+ }
+ .name-box h2 {
+    margin-bottom: 15px;
+ }
+ .name-box ul {
+    list-style: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+ }
+ .name-box li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+ }
+ .name-box li:last-child {
+    border-bottom: none;
+ }
